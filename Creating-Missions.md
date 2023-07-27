@@ -116,7 +116,7 @@ The NBT should look like this:
 ```
 For example, in mission "real_peaceful_mode:skeleton1" (an archer skeleton wants player to crack a glowing crystal block), the summon block is two blocks away from the glowing crystal, and the NBT of its block entity is:
 
-```json
+```
 {
   summon: { 
     ArmorItems: [{}, {}, {}, {id: "minecraft:chainmail_helmet", Count: 1b}]
